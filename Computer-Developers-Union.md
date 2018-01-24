@@ -1,0 +1,1 @@
+Built on a Docker container using Django, an app to schedule drone photography sessions
